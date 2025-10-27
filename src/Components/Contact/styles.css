@@ -1,0 +1,60 @@
+.contact-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #f9fafc;
+  border-radius: 12px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* LEFT GRID */
+.contact-info {
+  background-color: #007bff;
+  color: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+}
+
+.contact-info h2 {
+  margin-bottom: 20px;
+}
+
+.info-item {
+  margin-bottom: 20px;
+}
+
+.info-item h4 {
+  margin-bottom: 5px;
+}
+
+/* RIGHT GRID */
+.map-container {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+}
+
+.map-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+iframe {
+  border-radius: 8px;
+  width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-page {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info,
+  .map-container {
+    padding: 30px 20px;
+  }
+}
