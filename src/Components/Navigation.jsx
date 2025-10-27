@@ -80,36 +80,36 @@ function Navigation() {
 
         </Route>
         <Route path="/members" elements={<React.Fragment>
-          {/* <HeadContent
+          <HeadContent
             page="EXECUTIVE BODY"
             quote="Talent wins games, but teamwork and intelligence win championships."
-          /> */}
+          />
           <Member />
         </React.Fragment>}>
         </Route>
 
         <Route path="/Teams" element={<React.Fragment>
-          {/* <HeadContent
+          <HeadContent
             page="OUR TEAMS"
             quote="Behind every milestone is a team of dedicated professionals whose knowledge and leadership keep our operations strong, safe, and timely."
-          /> */}
+          />
           <Teams />
         </React.Fragment>}>
         </Route>
 
         <Route path="/About" element={<React.Fragment>
-          {/* <HeadContent
+          <HeadContent
             page="ABOUT US"
             quote="Trusted logistics built on reliability and timely performance"
-          /> */}
+          />
           <About /></React.Fragment>}>
         </Route>
 
         <Route path="/contact" element={<React.Fragment>
-          {/* <HeadContent
+          <HeadContent
             page="CONTACT US"
             quote="Trusted logistics built on reliability and timely performance"
-          /> */}
+          />
           <Contact /></React.Fragment>}></Route>
 
       </Routes>
