@@ -1,25 +1,35 @@
-//jshint esversion:6
-
 import React from "react";
-import "./styles.css"
+import "./styles.css"; // Optional if using plain CSS
 
-function Footer(){
-  var year=new Date().getFullYear();
+const Footer = () => {
   return (
-    <footer>
-    <h4>Follow Us On</h4>
-      <ul>
-        <li><span><a href="https://in.linkedin.com/company/ece-society-bit-mesra"><i className="fab fa-linkedin-in icon"></i></a></span></li>
-        <li><a href="https://www.instagram.com/ecesociety/?igshid=rzx7kqpvjuad"><i className="fab fa-instagram icon"></i></a></li>
-        <li><a  href="https://www.facebook.com/ecesoc.bitmesra/"><i className="fab fa-facebook-f icon"></i></a></li>
-        <li><a  href="mailto:singhaniajagdish@gmail.com?subject='Query' "><i className="fa fa-envelope icon"></i></a></li>
-      </ul>
+    <footer className="footer">
+      <div className="footer-container">
+        {/* Quick Links Section */}
+        <div className="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/About">About Us</a></li>
+            <li><a href="/Teams">Teams</a></li>
+            <li><a href="/Contact">Contact Us</a></li>
+          </ul>
+        </div>
 
-      <div>
-        <h6>Copyright &#169; {year} Swastik Minerals</h6>
+        {/* Contact Details Section */}
+        <div className="footer-section">
+          <h3>Contact Us</h3>
+          <p><strong>Address:</strong> Singhania Office, Near Swastik Agro Industries, Kohka, Tilda, Raipur, Chhattisgarh, 493114</p>
+          <p><strong>Phone:</strong> +91 7415844010, +917000689421</p>
+          <p><strong>Email:</strong> singhaniajagdish@gmail.com</p>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <p>© {new Date().getFullYear()} Swastik Minerals. All rights reserved.</p>
       </div>
     </footer>
   );
-}
+};
 
 export default Footer;

@@ -1,0 +1,85 @@
+/* Vision Section */
+.vision {
+  padding: 60px 20px;
+  text-align: center;
+}
+.vision h2 {
+  margin-bottom: 20px;
+}
+
+/* Mission Section */
+.mission {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.mission h2 {
+  margin-bottom: 20px;
+}
+
+/* Clients Section */
+.clients {
+  padding: 60px 20px;
+  text-align: center;
+}
+.client-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.client-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+  text-align: center;
+}
+
+/* Specialization Section */
+.specialization {
+  padding: 60px 20px;
+  text-align: center;
+}
+.specialization-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.special-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+/* Achievements Section */
+.achievements {
+  background: #f9f9f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+.achievement-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.achievement-card {
+  padding: 25px;
+  border-radius: 8px;
+  width: 250px;
+  border: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}

@@ -65,9 +65,8 @@ p {
 
 /*********** HEADER *********/
 .logo {
-  height: 80px;
-  width: 80px;
-  border-radius: 100%;
+  height: 100px;
+  width: 100px;
   margin-left: 3%;
   margin-right: 10px;
 }
@@ -75,7 +74,6 @@ p {
 .navbar {
   font-weight: 800;
   padding-right: 10px;
-  background-image: url("../images/header.jpg");
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -102,10 +100,13 @@ nav button {
   border-radius: 10%;
 }
 
-header {
-  background-image: url("../images/header.jpg");
+
+.headerImg{
+   background-image: url("../images/header.jpg");
   background-repeat: no-repeat;
   background-size: cover;
+  position: relative;
+  z-index:-1;
   text-align: center;
   padding: 8rem 0 1rem 0;
   color: #f4f4f4;
@@ -113,6 +114,19 @@ header {
   font-size: 3.5rem;
   word-wrap: break-word;
   line-height: 4rem;
+  height:400px;
+}
+
+
+.headerImg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Black with 50% opacity */
+  z-index: -1;
 }
 
 header p:first-child {
